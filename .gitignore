@@ -1,0 +1,11 @@
+# Executáveis compilados
+*.exe
+*.out
+*.o
+*.obj
+
+# Arquivos temporários e de build
+build/
+dist/
+.vscode/
+.idea/
